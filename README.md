@@ -1,0 +1,1 @@
+This is a mini react project in which I have created a Notes Web App in which you can add and delete notes, using State management and tailwind css.
